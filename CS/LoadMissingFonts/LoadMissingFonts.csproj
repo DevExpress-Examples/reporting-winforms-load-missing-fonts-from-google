@@ -2,17 +2,17 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="DevExpress.Drawing" Version="24.2.1-alpha-24254" />
-    <PackageReference Include="DevExpress.Reporting.Core" Version="24.2.1-alpha-24254" />
-    <PackageReference Include="DevExpress.Win.Reporting" Version="24.2.1-alpha-24254" />
-    <PackageReference Include="System.Data.SQLite" Version="1.0.118" />
+    <PackageReference Include="DevExpress.Drawing" Version="26.1.5" />
+    <PackageReference Include="DevExpress.Reporting.Core" Version="26.1.5" />
+    <PackageReference Include="DevExpress.Win.Reporting" Version="26.1.5" />
+    <PackageReference Include="System.Data.SQLite" Version="2.0.3" />
   </ItemGroup>
 
   <ItemGroup>
