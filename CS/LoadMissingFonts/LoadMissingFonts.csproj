@@ -12,7 +12,7 @@
     <PackageReference Include="DevExpress.Drawing" Version="26.1.5" />
     <PackageReference Include="DevExpress.Reporting.Core" Version="26.1.5" />
     <PackageReference Include="DevExpress.Win.Reporting" Version="26.1.5" />
-    <PackageReference Include="System.Data.SQLite" Version="2.0.3" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
